@@ -34,7 +34,7 @@ The client should now be entering the tigerzone!
 
 ***
 
-You can find our unit tests in Branch:Master. Go check them out in folder `tests`. To run our tests, run (from the foot directory) `make tests`. All unit tests will be run. 
+You can find our unit tests in Branch:Master. Go check them out in folder `tests`. To run our tests, run (from the foot directory) `make tests`. All unit tests will be compiled. You can run them by running tests/[insert filename] and tests will be run. 
 
 ### Known Bugs
 
