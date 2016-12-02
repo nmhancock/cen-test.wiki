@@ -18,7 +18,7 @@ All source code necessary to build the client is in branch:master. You will need
 
 From the command-line, run(from the root directory) 
 
-`Make`
+`make`
 
 The client will be compiled for you. Fast like a tiger.   
 
@@ -26,8 +26,9 @@ The client will be compiled for you. Fast like a tiger.
 
 ***
 
-You can find our unit tests in ***add where unit tests are***
-***add how to run the tests***
+You can find our unit tests in Branch:Master. Go check them out in folder `tests`.
+
+To run our tests, run (from the foot directory) `make tests`. All unit tests will be run. 
 
 ### Known Bugs
 
