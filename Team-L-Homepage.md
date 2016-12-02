@@ -42,7 +42,8 @@ You can find our unit tests in Branch:Master. Go check them out in folder `tests
 
 Our known bugs and issues needing to be addressed are: 
 
-* Our scoring for the game is not fully finished. The scoring is being done in `feature.c` if you would like to take a look. This is preventing us from allowing us to use our generate_available_moves function. This function is important for our AI as we are trying to use the Monte Carlo algorithm. The scoring is also preventing us from successfully being able to use our tigers, crocodiles, and dens. 
+* Our scoring for the game is not fully finished. The scoring is being done in `feature.c` if you would like to take a look.  This function is important for our AI as we are trying to use the Monte Carlo algorithm. The scoring is also preventing us from successfully being able to use our crocodiles, and dens. 
+* When running on the server, it pauses after "Match begins in 10 seconds"
 * Another thing we find important to note, is that when you run our test client and test server it may look a little funky as it is running infinitely but it is fine. It works how it is supposed to.  
 
 
