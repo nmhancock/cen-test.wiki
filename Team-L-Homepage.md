@@ -11,7 +11,7 @@ To guide us through our journey to the jungle, we created some design documents:
 All source code necessary to build the client is in branch:master and clone the repository. 
 
 From the command-line:
-Run(from the root directory) 'Make' and everything will compile for you. 
+Run(from the root directory) **'Make'** and everything will compile for you. 
 
 ### Unit Tests 
 You can find our unit tests in ***add where unit tests are***
