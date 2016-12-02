@@ -4,10 +4,13 @@
 
 ## Our ferocious tiger's are Ashley Cahill, Joey Chen, Nick Hancock, Joey Schiavi, Anton Valdez, and Chris Easton. 
 
-Unfortunately, we shared most of our files in the slack so we do not have usernames for you to look at besides our git gurus who handled the git for us. Their usernames are nick495 and valdeza.  
+Unfortunately, we shared most of our files in our slack (our team communication application)so we do not have usernames for you to look at besides our git gurus who handled the git for us. Their usernames are nick495 and valdeza.  
 
 To guide us through our journey to the jungle, we created some design documents: 
 
-[UML Game Diagram](<iframe src="https://drive.google.com/file/d/0BzDPcrGXPICNY3MycTI5ZmlMeFk/preview" width="640" height="480"></iframe>)
+You can find our unit tests in 
+
+Our known bugs and issues needing to be addressed are: 
+
 
 
