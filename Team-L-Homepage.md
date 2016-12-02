@@ -24,7 +24,10 @@ You can find our unit tests in ***add where unit tests are***
 
 ### Known Bugs
 Our known bugs and issues needing to be addressed are: 
-**add known bugs***
+
+* Crocodiles are inefficient. 
+Dens are inefficient. 
+ ****add when we are done with the night and see what we have. 
 
 
 
