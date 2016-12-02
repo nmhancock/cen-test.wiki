@@ -1,4 +1,4 @@
-# Welcome to **THE** Tiger Zone repository! This is Team **L**'s homepage.
+# Welcome to THE Tiger Zone repository! This is Team L's homepage.
 
 ## Our ferocious tiger's are Ashley Cahill, Joey Chen, Nick Hancock, Joey Schiavi, Anton Valdez, and Chris Easton. 
 
@@ -20,7 +20,21 @@ From the command-line, run(from the root directory)
 
 `make`
 
-The client will be compiled for you. Fast like a tiger.   
+The client will be compiled for you. Fast like a tiger.  
+
+To ensure our client runs correctly you will need to ensure you have the pip downloaded. Follow [these steps](https://pip.pypa.io/en/stable/installing/).
+
+Now it is time to run the client, you will need to two terminal windows. In on terminal window run(from root directory) 
+
+`python multiplexer.py` 
+
+**make sure you run this one first**
+
+in the other terminal window run(from root directory)
+
+`ai_client.c`
+
+The client should now be entering the tigerzone!
 
 ### Unit Tests 
 
@@ -37,7 +51,7 @@ To run our tests, run (from the foot directory) `make tests`. All unit tests wil
 Our known bugs and issues needing to be addressed are: 
 
 * Crocodiles are inefficient. 
-*Dens are inefficient. 
+* Dens are inefficient. 
  ****add when we are done with the night and see what we have. 
 
 
