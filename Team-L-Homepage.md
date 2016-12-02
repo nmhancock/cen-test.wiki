@@ -16,21 +16,15 @@ To guide us through our journey through the jungle, we created some design docum
 
 All source code necessary to build the client is in branch:master. You will need to clone the repository. 
 
-From the command-line, run(from the root directory) 
+From the command-line, run(from the root directory): 
 
 `make`
 
-The client will be compiled for you. Fast like a tiger.  
+The client will be compiled for you. Fast like a tiger. To ensure our client runs correctly you will need to ensure you have the pip downloaded. Follow [these steps](https://pip.pypa.io/en/stable/installing/) if you do not have it already installed. Now it is time to run the client, you will need to two terminal windows. In on terminal window run(from root directory):
 
-To ensure our client runs correctly you will need to ensure you have the pip downloaded. Follow [these steps](https://pip.pypa.io/en/stable/installing/).
+`python multiplexer.py` (**make sure you run this one first** )
 
-Now it is time to run the client, you will need to two terminal windows. In on terminal window run(from root directory) 
-
-`python multiplexer.py` 
-
-**make sure you run this one first**
-
-in the other terminal window run(from root directory)
+In the other terminal window run(from root directory):
 
 `ai_client.c`
 
@@ -40,9 +34,7 @@ The client should now be entering the tigerzone!
 
 ***
 
-You can find our unit tests in Branch:Master. Go check them out in folder `tests`.
-
-To run our tests, run (from the foot directory) `make tests`. All unit tests will be run. 
+You can find our unit tests in Branch:Master. Go check them out in folder `tests`. To run our tests, run (from the foot directory) `make tests`. All unit tests will be run. 
 
 ### Known Bugs
 
@@ -50,9 +42,8 @@ To run our tests, run (from the foot directory) `make tests`. All unit tests wil
 
 Our known bugs and issues needing to be addressed are: 
 
-* Crocodiles are inefficient. 
-* Dens are inefficient. 
- ****add when we are done with the night and see what we have. 
+* Our scoring for the game is not fully finished. The scoring is being done in `feature.c` if you would like to take a look. This is preventing us from allowing us to use our generate_available_moves function. This function is important for our AI as we are trying to use the Monte Carlo algorithm. The scoring is also preventing us from successfully being able to use our tigers, crocodiles, and dens. 
+* Another thing we find important to note, is that when you run our test client and test server it may look a little funky as it is running infinitely but it is fine. It works how it is supposed to.  
 
 
 
