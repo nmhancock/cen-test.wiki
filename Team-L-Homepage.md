@@ -5,7 +5,7 @@
 Unfortunately, we shared most of our files in our slack (our team communication application) so we do not have usernames for you to look at besides our git gurus who handled the git uploads for us. Their usernames are nick495 and valdeza.  
 
 ### Architecture and Design
-To guide us through our journey through the jungle, we created some design documents: 
+To guide us through our journey through the jungle, we created some design documents. Go check them out in branch:Master in folder `Design`. In that folder you will find our Gameflow UML diagram, our ObjectUML diagram, our PlayGameUML diagram and our useCases. 
 
 ### Compilation 
 All source code necessary to build the client is in branch:master. You will need to clone the repository. 
