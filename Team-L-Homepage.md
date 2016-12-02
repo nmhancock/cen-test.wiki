@@ -8,7 +8,13 @@ Unfortunately, we shared most of our files in our slack (our team communication 
 
 ***
 
-To guide us through our journey through the jungle, we created some design documents. Go check them out in branch:Master in folder `Design`. In that folder you will find our Gameflow UML diagram, our ObjectUML diagram, our PlayGameUML diagram and our useCases. 
+To guide us through our journey through the jungle, we created some design documents. Go check them out in branch:Master in folder `Design`. In that folder you will find our Gameflow UML diagram, our ObjectUML diagram, our PlayGameUML diagram and our useCases.
+
+In addition, features (implemented in features.{c,h}) deserve special mention. The basic algorithm for feature handling (where a feature is defined as a series of connected edges of the same type) is as follows:
+A tile is broken up into symmetry groups (called corners) in init_adjs() under tile.c Each tile has 12 corners, and each corner has a group, thus there are 12 groups. init_adjs() builds a 12x12 matrix describing this situation, with each row corresponding to a that corner's group. A corner is either a group leader, in which case its row in the matrix will list all other corners in the group (with values incremented by 1 for a reason to be specified later) followed by zeroes. A group member will have a special canary value of 0 as the first value in its row, followed by the index of its group leader.
+
+Hooking a tile into the network of placed tiles is roughly as simple as checking the validity of placing the tile, generating the above mentioned group matrix, and then for each corner looking up its opposing corner (which is on another tile), seeing if that corner has been placed (is not null), and if so merging it with the current corner. The corners within a group are then merged, and the algorithm is complete.
+
 
 ### Compilation 
 
