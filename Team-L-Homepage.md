@@ -2,21 +2,19 @@
 
 ## Our ferocious tiger's are Ashley Cahill, Joey Chen, Nick Hancock, Joey Schiavi, Anton Valdez, and Chris Easton. 
 
-Unfortunately, we shared most of our files in our slack (our team communication application)so we do not have usernames for you to look at besides our git gurus who handled the git for us. Their usernames are nick495 and valdeza.  
+Unfortunately, we shared most of our files in our slack (our team communication application) so we do not have usernames for you to look at besides our git gurus who handled the git uploads for us. Their usernames are nick495 and valdeza.  
 
 ### Architecture and Design
-To guide us through our journey to the jungle, we created some design documents: 
+To guide us through our journey through the jungle, we created some design documents: 
 
 ### Compilation 
-All source code necessary to build the client is in branch:master and clone the repository. 
+All source code necessary to build the client is in branch:master. You will need to clone the repository. 
 
-From the command-line:
-
-Run(from the root directory) 
+From the command-line, run(from the root directory) 
 
 `Make`
 
-The client will be compiled for you.  
+The client will be compiled for you. Fast like a tiger.   
 
 ### Unit Tests 
 You can find our unit tests in ***add where unit tests are***
@@ -26,7 +24,7 @@ You can find our unit tests in ***add where unit tests are***
 Our known bugs and issues needing to be addressed are: 
 
 * Crocodiles are inefficient. 
-Dens are inefficient. 
+*Dens are inefficient. 
  ****add when we are done with the night and see what we have. 
 
 
