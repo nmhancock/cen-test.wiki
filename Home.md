@@ -17,9 +17,13 @@ In addition, features (implemented in features.{c,h}) deserve special mention. T
 > Hooking a tile into the network of placed tiles is roughly as simple as checking the validity of placing the tile, generating the above mentioned group matrix, and then for each corner looking up its opposing corner (which is on another tile), seeing if that corner has been placed (is not null), and if so merging it with the current corner. The corners within a group are then merged, and the algorithm is complete.
 
 
-### Compilation 
+### Compilation / Running
 
 ***
+
+Before starting, there is a prerequisite we need to take care of: our Python code uses [the _bidict_ package](https://bidict.readthedocs.io/en/master/home.html).  
+To download it, run `pip install bidict` (you may need sudoer/Administrative privileges).  
+If you do not have _pip_, please follow [these steps](https://pip.pypa.io/en/stable/installing/) to install it.
 
 All source code necessary to build the client is in the 'master' branch. You will either need to [clone the repository](https://github.com/Nick495/cen-test.git) or [download a .zip copy](https://github.com/Nick495/cen-test/archive/master.zip). 
 
@@ -27,7 +31,7 @@ From the command-line `cd` to where ever you downloaded our project and simply r
 
 `make`
 
-The client will be compiled for you. Fast like a tiger. To ensure our client runs correctly you will need to have _pip_ downloaded. Follow [these steps](https://pip.pypa.io/en/stable/installing/) if you do not have it already installed. Now it is time to run the client, you will need two terminal windows. In one of them run:
+The client will be compiled for you. Fast like a tiger. Now it is time to run the client, you will need two terminal windows. In one of them run:
 
 `python multiplexer.py` **(make sure to run this first!)**
 
